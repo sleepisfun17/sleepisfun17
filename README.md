@@ -66,3 +66,23 @@ Windows app for diagnosing and blocking mechanical keyboard chatter. Includes a 
 Monitor Windows machines on your LAN with a lightweight Hub + Agent architecture. Real-time metrics every 5 seconds, 1-hour in-memory live charts, 7-day persisted hourly peaks, and guided setup wizards.
 
 [Download](https://github.com/sleepisfun17/ServerPulse/releases/latest) · [Source code](https://github.com/sleepisfun17/ServerPulse)
+
+---
+
+## Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,android,java,postgres,sqlite,git,githubactions" alt="Tech Stack" />
+</p>
+
+---
+
+## Contribution Graph
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sleepisfun17/sleepisfun17/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sleepisfun17/sleepisfun17/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution graph snake animation" src="https://raw.githubusercontent.com/sleepisfun17/sleepisfun17/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
